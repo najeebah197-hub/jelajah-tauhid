@@ -156,3 +156,6 @@ body.cining #hud,body.cining #labels,body.cining #stick{display:none!important}
 #loadP::after{content:'';position:absolute;bottom:8px;left:-52px;right:-52px;height:5px;background:repeating-linear-gradient(90deg,#ffffff59 0 30px,transparent 30px 52px);border-radius:3px;animation:tnh .46s linear infinite;will-change:transform}
 [dir=rtl] #loadP::after{animation-direction:reverse}@keyframes tnh{to{transform:translateX(-52px)}}
 @media(prefers-reduced-motion:reduce){.jln canvas{animation-duration:1.2s!important;animation-iteration-count:infinite!important}}
+/* tajuk Arab berbaris: ruang tinggi supaya baris atas dan bawah tidak terpotong */
+#login h1{font-family:'Noto Naskh Arabic',var(--fa);font-weight:700;font-size:clamp(38px,7.4vw,84px);line-height:1.5;margin-bottom:-6px;text-shadow:0 4px 0 var(--deep),0 10px 30px #08343a66}
+@media(max-height:760px){#login h1{font-size:clamp(34px,7vw,46px)}}
